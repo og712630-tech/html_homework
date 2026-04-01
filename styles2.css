@@ -1,0 +1,14 @@
+.red { color: red; }
+.green { color: green; }
+.italic { font-style: italic; }
+.bold { font-weight: bold; }
+
+.xxsmall { font-size: 0.5em; }
+.xsmall { font-size: 0.7em; }
+.medium { font-size: 1em; }
+.large { font-size: 1.2em; }
+.xlarge { font-size: 1.5em; }
+.xxlarge { font-size: 2em; }
+
+/* Новый класс для размера "small" */
+.small { font-size: 0.8em; }
